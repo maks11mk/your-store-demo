@@ -1,0 +1,134 @@
+[
+  {
+    "id": "premiata-lander-8410",
+    "brand": "Premiata",
+    "name": "Lander 8410",
+    "category": "Взуття",
+    "status": "Під замовлення",
+    "priceUah": 10490,
+    "sizes": ["40", "41", "42", "43", "44", "45", "46"],
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86",
+    "description": "Найновіша колекція від італійського бренду. Багатошаровий верх, виразна підошва та фірмовий колорблок. Яскрава пара на кожен день."
+  },
+  {
+    "id": "premiata-mick-8451",
+    "brand": "Premiata",
+    "name": "Mick 0.1 8451",
+    "category": "Взуття",
+    "status": "В наявності",
+    "priceUah": 10990,
+    "sizes": ["40", "41", "43", "45"],
+    "image": "https://images.unsplash.com/photo-1727061180303-d91cdeca6f9c",
+    "description": "Лаконічна світла модель із замшевими деталями 😍 Легко поєднується з джинсами та чиносами, підходить на будь-який сезон."
+  },
+  {
+    "id": "premiata-moerun-8538",
+    "brand": "Premiata",
+    "name": "Moerun 8538",
+    "category": "Взуття",
+    "status": "Під замовлення",
+    "priceUah": 10690,
+    "sizes": ["40", "41", "42", "43", "44", "45", "46"],
+    "image": "https://images.unsplash.com/photo-1788029011405-b7e732ed6b44",
+    "description": "Замшева пара в теплих коричневих відтінках 🍂 Мʼяка посадка та ретро-силует — топ під демісезонний гардероб."
+  },
+  {
+    "id": "nike-vomero-roam",
+    "brand": "Nike",
+    "name": "Zoom Vomero Roam",
+    "category": "Взуття",
+    "status": "Під замовлення",
+    "priceUah": 6290,
+    "sizes": ["38", "39", "40", "41", "42", "43", "44", "45"],
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa",
+    "description": "Топова модель на актуальну погоду та демісезон 💦 Амортизація Zoom, чоловічі та жіночі розміри."
+  },
+  {
+    "id": "nike-air-force-1",
+    "brand": "Nike",
+    "name": "Air Force 1 '07",
+    "category": "Взуття",
+    "status": "В наявності",
+    "priceEur": 130,
+    "sizes": ["39", "40", "41", "42", "43", "44"],
+    "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28",
+    "description": "Біла класика, що ніколи не виходить з моди. Шкіряний верх та амортизація Air."
+  },
+  {
+    "id": "stone-island-longsleeve",
+    "brand": "Stone Island",
+    "name": "Лонгслів Logo Black",
+    "category": "Одяг",
+    "status": "В наявності",
+    "priceEur": 145,
+    "sizes": ["S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1618354691551-44de113f0164",
+    "description": "Базовий чорний лонгслів із щільної бавовни. Мінімалістичний принт, вільна посадка."
+  },
+  {
+    "id": "cp-company-sweatshirt",
+    "brand": "C.P. Company",
+    "name": "Світшот Light Fleece",
+    "category": "Одяг",
+    "status": "Під замовлення",
+    "priceEur": 190,
+    "sizes": ["M", "L", "XL", "2XL"],
+    "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633",
+    "description": "Мʼякий світшот із бавовняного флісу. Чиста база, яку зручно носити самостійно або під куртку."
+  },
+  {
+    "id": "stone-island-bomber",
+    "brand": "Stone Island",
+    "name": "Бомбер Nylon Metal",
+    "category": "Одяг",
+    "status": "Під замовлення",
+    "priceEur": 520,
+    "sizes": ["M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea",
+    "description": "Легкий бомбер на блискавці з характерним відливом. Ідеальний верхній шар на весну та осінь."
+  },
+  {
+    "id": "coach-crossbody",
+    "brand": "Coach",
+    "name": "Сумка крос-боді Leather",
+    "category": "Сумки",
+    "status": "В наявності",
+    "priceEur": 240,
+    "sizes": ["ONE SIZE"],
+    "image": "https://images.unsplash.com/photo-1600857062241-98e5dba7f214",
+    "description": "Компактна шкіряна сумка з клапаном і регульованим ремінцем. Вміщує телефон, гаманець та ключі."
+  },
+  {
+    "id": "boss-backpack",
+    "brand": "BOSS",
+    "name": "Рюкзак City Navy",
+    "category": "Сумки",
+    "status": "Під замовлення",
+    "priceEur": 180,
+    "sizes": ["ONE SIZE"],
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62",
+    "description": "Міський рюкзак стриманого темно-синього кольору з відділенням для ноутбука."
+  },
+  {
+    "id": "tissot-tradition",
+    "brand": "Tissot",
+    "name": "Tradition Chronograph",
+    "category": "Аксесуари",
+    "status": "Під замовлення",
+    "priceEur": 395,
+    "sizes": ["ONE SIZE"],
+    "image": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3",
+    "description": "Швейцарський хронограф у класичному стилі зі шкіряним ремінцем. Сильний подарунок."
+  },
+  {
+    "id": "premiata-beanie",
+    "brand": "Premiata",
+    "name": "Шапка Beanie",
+    "category": "Аксесуари",
+    "status": "В наявності",
+    "priceUah": 5890,
+    "sizes": ["ONE SIZE"],
+    "image": "https://images.unsplash.com/photo-1618354691792-d1d42acfd860",
+    "description": "100% вовна. Прослужить не один сезон 🔥"
+  }
+]

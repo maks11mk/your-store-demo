@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+/* Фірмові кольори та шрифти (чорно-білий стиль логотипу) */
+@theme {
+  --color-ink: #0b0b0b;
+  --color-muted: #6b6b70;
+  --color-line: #e5e5e8;
+  --color-soft: #f4f4f5;
+  --color-stock: #157f3c;
+  --font-sans: 'Montserrat Variable', system-ui, sans-serif;
+  --font-script: 'Caveat Variable', cursive;
+}
+
+body {
+  @apply bg-white font-sans text-ink antialiased;
+}
+
+button {
+  cursor: pointer;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
