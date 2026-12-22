@@ -1,5 +1,5 @@
 import { config } from '../config'
-import { shopName } from '../lib/shop'
+import { nameMain, nameScript, shopName } from '../lib/shop'
 import { InstagramIcon, SearchIcon, TelegramIcon } from './Icons'
 
 const social = 'flex size-11 items-center justify-center rounded-full border border-line transition hover:bg-ink hover:text-white'
@@ -8,9 +8,9 @@ export function Header({ query, onQuery }: { query: string; onQuery: (v: string)
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-white/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-3 px-4 py-3">
-        <a href="#" className="mr-auto leading-none" aria-label={shopName}>
-          <span className="text-2xl font-black tracking-tight">{config.nameMain}</span>
-          <span className="ml-1 font-script text-2xl lowercase">{config.nameScript}</span>
+        <a href="#" className="mr-auto min-w-0 flex-1 leading-none break-words" aria-label={shopName}>
+          <span className="text-2xl font-black tracking-tight">{nameMain}</span>
+          <span className="ml-1 font-script text-2xl lowercase">{nameScript}</span>
         </a>
         <div className="flex gap-2 sm:order-3">
           <a className={social} href={config.instagramUrl} target="_blank" rel="noreferrer" aria-label="Instagram">

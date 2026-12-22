@@ -97,7 +97,7 @@ export default function App() {
       <footer className="mt-8 bg-ink px-4 py-8 text-center text-sm text-white">
         <p className="text-lg font-black">{shopName}</p>
         <p className="mx-auto mt-2 max-w-sm text-white/70">{config.description}</p>
-        <p className="mt-2 text-white/70">📍 Шоурум у м. {config.city}</p>
+        <p className="mt-2 text-white/70">📍 Шоурум: {config.city}</p>
       </footer>
 
       {selected && <ProductModal key={selected.id} product={selected} onClose={close} />}

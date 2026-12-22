@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { config } from '../config'
-import { copyText, orderText, photo, prices } from '../lib/shop'
+import { copyText, photo, prices } from '../lib/shop'
 import { ONE_SIZE, type Product } from '../types'
 import { InstagramIcon, TelegramIcon } from './Icons'
 import { StatusBadge } from './ProductCard'
@@ -10,7 +10,7 @@ export function ProductModal({ product, onClose }: { product: Product; onClose: 
   const [size, setSize] = useState(product.sizes.length === 1 ? product.sizes[0] : '')
   const [notice, setNotice] = useState('')
   const { uah, eur } = prices(product)
-  const text = size ? orderText(product, size) : ''
+  const text = size ? config.orderMessage : ''
 
   useEffect(() => {
     ref.current?.showModal()
@@ -28,7 +28,7 @@ export function ProductModal({ product, onClose }: { product: Product; onClose: 
       return
     }
     const ok = await copyText(text)
-    setNotice(ok ? '✅ Текст замовлення скопійовано — вставте його в чат' : `Скопіюйте текст вручну:\n\n${text}`)
+    setNotice(ok ? '✅ Текст повідомлення скопійовано — вставте його в чат' : `Скопіюйте текст вручну:\n\n${text}`)
   }
 
   const button = 'flex h-13 items-center justify-center gap-2 rounded-full font-bold transition active:scale-[0.98]'

@@ -1,7 +1,13 @@
 import { config } from '../config'
 import type { Product } from '../types'
 
-export const shopName = `${config.nameMain} ${config.nameScript}`
+// ?name=... підставляє назву клієнта; обрізаємо, щоб довга назва не зламала шапку
+const nameParam = new URLSearchParams(location.search).get('name')?.trim().replace(/\s+/g, ' ').slice(0, 40)
+export const shopName = nameParam || config.name
+
+const words = shopName.split(' ')
+export const nameScript = words.length > 1 ? words.pop()! : ''
+export const nameMain = words.join(' ')
 
 const round = (n: number, step: number) => Math.round(n / step) * step
 const fmt = new Intl.NumberFormat('uk-UA')
@@ -16,17 +22,6 @@ export function photo(url: string, width: number) {
   // Параметри обрізки розуміє тільки Unsplash; власні фото віддаємо як є
   if (!url.includes('images.unsplash.com')) return url
   return `${url}?auto=format&fit=crop&q=75&w=${width}&h=${Math.round(width * 1.25)}`
-}
-
-export function orderText(p: Product, size: string) {
-  const { uah, eur } = prices(p)
-  return [
-    `Вітаю! Хочу замовити в ${shopName}:`,
-    `${p.brand} ${p.name}`,
-    `Розмір: ${size}`,
-    `Ціна: ${uah} (${eur})`,
-    `Статус: ${p.status}`,
-  ].join('\n')
 }
 
 export async function copyText(text: string): Promise<boolean> {
